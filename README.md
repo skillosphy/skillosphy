@@ -1,7 +1,5 @@
 <div align="center">
 
-# Desktop Dev, Systems, GPUS
-
 <p>
    <img src="assets/i-like-computer.png" width="88" height="31"/>
    <img src="assets/linus.gif" width="88" height="31"/>
